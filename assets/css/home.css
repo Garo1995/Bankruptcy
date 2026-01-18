@@ -1,0 +1,2058 @@
+header{
+    background: #0396DC;
+}
+.header-main{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 0;
+}
+.header-title strong{
+    font-weight: bold;
+    font-size: 24px;
+    line-height: 31px;
+    color: #FFFFFF;
+}
+.header-title p{
+    font-weight: normal;
+    font-size: 16px;
+    line-height: 21px;
+    color: #FFFFFF;
+}
+.sidenav{
+    display: flex;
+    align-items: center;
+}
+.sidenav ul{
+    display: flex;
+    align-items: center;
+}
+.sidenav ul li{
+    margin-right: 45px;
+}
+.sidenav ul li a{
+    font-weight: normal;
+    font-size: 16px;
+    line-height: 21px;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    transition: 0.3s;
+    position: relative;
+}
+.sidenav ul li a:before{
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    background: #FFFFFF;
+    width: 0;
+    height: 1px;
+    transition: 0.3s;
+}
+.sidenav ul li a:hover:before{
+    width: 100%;
+    left: 0;
+}
+.open-menu {
+    display: none;
+    width: 26px;
+    height: 20px;
+    position: relative;
+}
+.open-menu span {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 3px;
+    background: #FFFFFF;
+    -webkit-transition: 0.3s;
+    -o-transition: 0.3s;
+    transition: 0.3s;
+    border-radius: 5px;
+}
+.close-menu {
+    display: none;
+}
+
+.close-menu span {
+    top: 50%;
+    -webkit-transform: translateY(-50%);
+    -ms-transform: translateY(-50%);
+    transform: translateY(-50%);
+}
+.close-menu span:first-child, .close-menu span:last-child {
+    display: none;
+}
+.close-menu span:nth-child(2) {
+    -webkit-transform: rotate(45deg);
+    -ms-transform: rotate(45deg);
+    transform: rotate(45deg)
+}
+.close-menu span:nth-child(3) {
+    -webkit-transform: rotate(-45deg);
+    -ms-transform: rotate(-45deg);
+    transform: rotate(-45deg)
+}
+.anim-menu {
+    -webkit-transform: translateX(0%) !important;
+    -ms-transform: translateX(0%) !important;
+    transform: translateX(0%) !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+.body_fix .for-mobile-bg {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 9;
+    left: 0;
+}
+.body_fix {
+    width: 100%;
+    overflow: hidden;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+.body_fix .open-menu.close-menu {
+    z-index: 99999999;
+}
+
+/*=============-for-header-end-=============*/
+
+.sverdlovsk-region-phone{
+    text-align: right;
+    padding-left: 80px;
+}
+.sverdlovsk-region-phone a{
+    display: block;
+    color: #FFFFFF;
+    text-align: right;
+}
+.call-us-block{
+    font-weight: normal;
+    font-size: 16px;
+    line-height: 21px;
+}
+.header-phone{
+    font-weight: bold;
+    font-size: 24px;
+    line-height: 31px;
+}
+.write-bankruptcy-them{
+    background: #060D1F;
+}
+.write-bankruptcy-flex{
+    padding-top: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.write-bankruptcy-info{
+    max-width: 674px;
+    width: 100%;
+    padding-bottom: 30px;
+    margin-right: -25px;
+}
+.write-bankruptcy-info ul{
+    margin: 40px 0 50px;
+}
+.write-bankruptcy-info ul li{
+    font-weight: normal;
+    font-size: 24px;
+    line-height: 48px;
+    color: #FFFFFF;
+    padding-left: 30px;
+    position: relative;
+}
+.write-bankruptcy-info ul li:before{
+    content: "";
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 0;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    border: 4px solid #0396DC;
+}
+.block-supervisor{
+    max-width: 479px;
+    width: 100%;
+    position: relative;
+}
+.block-supervisor-photo{
+    width: 100%;
+    display: flex;
+}
+.block-supervisor-info{
+    position: absolute;
+    right: 0;
+    bottom: 124px;
+    max-width: 387px;
+    width: 100%;
+}
+.block-supervisor-name{
+    max-width: 387px;
+    width: 100%;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #FFFFFF;
+    border-radius: 8px;
+}
+.block-supervisor-info p{
+    text-align: center;
+    margin-top: 5px;
+    font-weight: normal;
+    font-size: 16px;
+    line-height: 21px;
+    color: #FFFFFF;
+}
+.clients-written{
+    margin: 80px auto 110px;
+    max-width: 980px;
+    width: 100%;
+}
+.clients-written h2{
+    text-align: center;
+    color: #262626;
+}
+h2 span{
+    font-weight: bold;
+    font-size: 36px;
+    line-height: 47px;
+    color: #0396DC;
+}
+.clients-written-slider{
+    margin-top: 45px;
+}
+.clients-written-photo{
+    max-width: 221px;
+    width: 100%;
+    height: 167px;
+    border-radius: 8px;
+    display: flex;
+    margin: 0 auto;
+}
+.clients-written-photo img{
+    border-radius: 8px;
+}
+.clients-written-slider .slick-prev {
+    left: -50px;
+    transform: rotate(-45deg);
+}
+.clients-written-slider .slick-next{
+    right: -50px;
+    transform: rotate(135deg);
+
+}
+.clients-written-slider .slick-prev, .clients-written-slider .slick-next {
+    width: 18px;
+    height: 18px;
+    border-top: 4px solid #0396DC;
+    border-left: 4px solid #0396DC;
+    z-index: 9;
+}
+.clients-written-slider .slick-dots {
+    bottom: -55px;
+    z-index: 9;
+
+}
+.clients-written-slider .slick-dots li {
+    width: 15px;
+    height: 15px;
+    margin: 0 10px;
+    transition: 0.3s;
+}
+.clients-written-slider .slick-dots li button {
+    width: 100%;
+    height: 100%;
+    border: 4px solid #D9D9D9;
+    background: unset;
+    transition: 0.3s;
+
+}
+.clients-written-slider .slick-dots li.slick-active button {
+    background: #0396DC;
+    border: 4px solid transparent;
+}
+.slick-prev:before, .slick-next:before{
+    display: none;
+}
+.slick-dotted.slick-slider {
+    margin-bottom: 0!important;
+}
+
+.stages-our-work{
+    width: 100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.stages-our-block{
+    padding: 80px 0 10px;
+}
+.stages-our-block h2{
+    text-align: center;
+    color: #FFFFFF;
+}
+.stages-our-flex{
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 100px;
+    position: relative;
+}
+.stages-our-flex:before{
+    content: "";
+    position: absolute;
+    top: 67px;
+    right: 0;
+    background-image: url("../img/line1.png");
+    background-repeat: no-repeat;
+    max-width: 919px;
+    width: 100%;
+    height: 235px;
+}
+.stages-our-debt-over{
+    background: #0396DC;
+    border-radius: 0px 8px 8px 0px;
+    max-width: 250px;
+    width: 100%;
+    height: 147px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.stages-our-debt-over:before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -155px;
+    background: #0396DC;
+    max-width: 175px;
+    width: 100%;
+    height: 147px;
+}
+.stages-our-debt-over p{
+    font-weight: normal;
+    font-size: 24px;
+    line-height: 31px;
+    color: #FFFFFF;
+    position: relative;
+    z-index: 7;
+}
+.stages-our-debt-over strong{
+    font-weight: bold;
+    font-size: 36px;
+    line-height: 47px;
+    color: #FFFFFF;
+    z-index: 7;
+}
+.for-icon-rup{
+    position: relative;
+    padding-right: 26px;
+    z-index: 7;
+}
+.for-icon-rup:after{
+    content: "";
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    right: 0;
+    background-image: url("../img/for-rub.png");
+    background-repeat: no-repeat;
+    width: 21px;
+    height: 27px;
+
+}
+.hold-meeting-office{
+    max-width: 255px;
+    width: 100%;
+    margin-left: 30px;
+    margin-bottom: 80px;
+    position: relative;
+}
+.hold-meeting-office:after{
+    content: "";
+    position: absolute;
+    bottom: -5px;
+    left: 50%;
+    transform: translateX(-50%);
+    max-width: 235px;
+    width: 100%;
+    height: 126px;
+    background: #0396DC;
+    border-radius: 8px;
+}
+.hold-meeting-of-text{
+    background: #FFFFFF;
+    border-radius: 8px;
+    width: 100%;
+    height: 147px;
+    padding: 42px 10px;
+    position: relative;
+    z-index: 8;
+}
+.hold-meeting-of-text span{
+    width: 40px;
+    height: 40px;
+    background: #0396DC;
+    border-radius: 50%;
+    font-weight: bold;
+    font-size: 16px;
+    line-height: 21px;
+    color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.hold-meeting-of-text p{
+    font-weight: normal;
+    font-size: 24px;
+    line-height: 31px;
+    text-align: center;
+    color: #000000;
+}
+.debt-been-canceled{
+    max-width: 513px;
+    width: 100%;
+    height: 148px;
+    border: 4px solid #0396DC;
+    border-radius: 8px;
+    background: unset;
+    text-align: center;
+    padding: 17px;
+    margin-right: 27px;
+    position: relative;
+}
+.debt-been-canceled:after{
+    content: "";
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    right: -30px;
+    width: 60px;
+    height: 60px;
+    background-image: url("../img/Group245.png");
+    background-repeat: no-repeat;
+}
+.debt-been-canceled p{
+    font-weight: normal;
+    font-size: 24px;
+    line-height: 31px;
+    color: #FFFFFF;
+}
+.debt-been-canceled strong{
+    font-weight: bold;
+    font-size: 36px;
+    line-height: 47px;
+    color: #FFFFFF;
+}
+.debt-been-canceled .btn{
+    margin: 16px auto -40px;
+    max-width: 230px;
+    height: 60px;
+}
+.result-guaranteed-contract{
+    margin-top: 80px;
+    margin-bottom: -40px;
+}
+.result-guaranteed-title{
+    text-align: center;
+}
+.result-guaranteed-title p{
+    font-weight: normal;
+    font-size: 24px;
+    line-height: 31px;
+    color: #262626;
+    margin-top: 7px;
+}
+.result-guaranteed-pun{
+    margin: 70px auto 0;
+    position: relative;
+    max-width: 920px;
+    width: 100%;
+}
+.result-guaranteed-pun:before{
+    content: "";
+    position: absolute;
+    bottom: -5px;
+    left: 50%;
+    transform: translateX(-50%);
+    max-width: 900px;
+    width: 100%;
+    height: 126px;
+    background: #0396DC;
+    border-radius: 8px;
+    z-index: 1;
+}
+.result-guaranteed-info{
+    width: 100%;
+    background: #A2D5F2;
+    border-radius: 8px;
+    padding-bottom: 28px;
+    position: relative;
+    z-index: 7;
+}
+.result-guaranteed-name{
+    max-width: 387px;
+    width: 100%;
+    height: 50px;
+    margin: 0 auto;
+    background: #0396DC;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    top: -25px;
+}
+.result-guaranteed-name p{
+    font-weight: bold;
+    font-size: 16px;
+    line-height: 21px;
+    text-align: center;
+    color: #FFFFFF;
+}
+.result-guaranteed-info>p{
+    margin: 0 auto;
+    text-align: center;
+    max-width: 622px;
+    width: 100%;
+    font-weight: normal;
+    font-size: 24px;
+    line-height: 31px;
+    color: #131B24;
+}
+.result-guaranteed-info>p strong{
+    font-weight: bold;
+    font-size: 24px;
+    line-height: 31px;
+    color: #131B24;
+}
+.leave-request-bg{
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+}
+.leave-request-tit{
+    padding: 152px 0 75px;
+    max-width: 714px;
+    width: 100%;
+    margin: 0 auto;
+}
+.leave-request-tit h2{
+    color: #FFFFFF;
+}
+.leave-request-form{
+    margin-top: 44px;
+}
+.leave-request-fl{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.leave-request-inp{
+    max-width: 332px;
+    width: 100%;
+    margin-right: 10px;
+}
+.leave-request-inp label{
+    display: flex;
+    width: 100%;
+}
+.leave-request-inp label input{
+    width: 100%;
+    height: 60px;
+    background: #FFFFFF;
+    border-radius: 8px;
+    padding: 5px 5px 5px 20px;
+    font-weight: normal;
+    font-size: 14px;
+    line-height: 18px;
+    color: rgb(38, 38, 38);
+}
+.leave-request-inp label input::placeholder{
+    color: rgba(38, 38, 38, 0.5);
+}
+.leave-request-kon{
+    margin-top: 20px;
+    text-align: center;
+}
+.leave-request-kon p{
+    font-weight: normal;
+    font-size: 14px;
+    line-height: 18px;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.5);
+    max-width: 418px;
+    width: 100%;
+    margin: 0 auto;
+}
+.leave-request-kon a{
+    font-weight: normal;
+    font-size: 14px;
+    line-height: 18px;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.5);
+    text-decoration: underline;
+    transition: 0.3s;
+}
+.leave-request-kon a:hover{
+    text-decoration: unset;
+}
+.differ-from-other{
+    margin: 80px 0 0;
+}
+.differ-from-other h2{
+    text-align: center;
+}
+.differ-other-block{
+    max-width: 1440px;
+    width: 100%;
+    margin: 50px auto 0;
+}
+.differ-other-flex{
+    display: flex;
+    width: 100%;
+}
+.differ-our-company{
+    padding: 40px 72px 50px 15px;
+    width: 50%;
+    background: #060D1F;
+    display: flex;
+    justify-content: flex-end;
+}
+.differ-our-company-box{
+    max-width: 484px;
+    width: 100%;
+    text-align: right;
+}
+.differ-our-company-box strong{
+    font-weight: bold;
+    font-size: 24px;
+    line-height: 31px;
+    text-align: right;
+    color: #0396DC;
+    display: block;
+}
+.differ-our-company-box ul li{
+    text-align: right;
+    font-weight: normal;
+    font-size: 14px;
+    line-height: 18px;
+    color: #FFFFFF;
+    margin-top: 20px;
+    position: relative;
+}
+.differ-our-company-box ul li:after{
+    content: "";
+    position: absolute;
+    top: 2px;
+    right: -40px;
+    width: 21px;
+    height: 15px;
+    background-image: url("../img/ptich.png");
+    background-repeat: no-repeat;
+}
+.most-competitors{
+    background: #A2D5F2;
+    width: 50%;
+    display: flex;
+    justify-content: flex-start;
+    padding: 40px 15px 50px 66px;
+
+}
+.most-competitors-box strong{
+    font-weight: bold;
+    font-size: 24px;
+    line-height: 31px;
+    color: #262626;
+}
+.most-competitors-box{
+    max-width: 488px;
+}
+.most-competitors-box li{
+    margin-top: 20px;
+    position: relative;
+    font-weight: normal;
+    font-size: 14px;
+    line-height: 18px;
+    color: #262626;
+}
+.most-competitors-box li:before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -36px;
+    width: 16px;
+    height: 15px;
+    background-image: url("../img/Xse.png");
+    background-repeat: no-repeat;
+}
+.block-for-test{
+    max-width: 664px;
+    width: 100%;
+    margin: 80px auto;
+}
+.block-for-test h2{
+    text-align: center;
+}
+.block-for-test .btn{
+    margin: 40px auto;
+}
+
+.pay-installments-bg{
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+}
+.pay-installments-main{
+    padding: 50px 0 80px;
+}
+.pay-installments-title{
+    max-width: 718px;
+    width: 100%;
+    margin: 0 auto;
+    text-align: center;
+}
+.pay-installments-title h2{
+    color: #FFFFFF;
+}
+.pay-installments-title p{
+    font-weight: normal;
+    font-size: 24px;
+    line-height: 31px;
+    color: #FFFFFF;
+    margin-top: 10px;
+}
+.pay-installments-flex{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    max-width: 944px;
+    width: 100%;
+    margin: 0 auto;
+}
+.pay-installments-info{
+    max-width: 183px;
+    width: 100%;
+    text-align: center;
+    margin: 58px 0 50px;
+    position: relative;
+}
+.pay-installments-info + .pay-installments-info:before{
+    content: "";
+    position: absolute;
+    left: -204px;
+    top: 25px;
+    width: 217px;
+    height: 50px;
+    background-image: url("../img/Grou2.png");
+    background-repeat: no-repeat;
+}
+.pay-installments-icon{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: #0396DC;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.pay-installments-info p{
+    font-weight: normal;
+    font-size: 24px;
+    line-height: 31px;
+    text-align: center;
+    color: #FFFFFF;
+    margin-top: 20px;
+}
+.pay-installments-info strong{
+    font-weight: bold;
+    font-size: 36px;
+    line-height: 47px;
+    text-align: center;
+    color: #0396DC;
+    display: block;
+    width: max-content;
+    margin: 0 auto;
+}
+.pay-installments-info .for-icon-rup:after {
+    background-image: url('../img/are-rub.png');
+    width: 25px;
+    height: 32px;
+    top: 47%;
+}
+.pay-installments-bt{
+    max-width: 555px;
+    width: 100%;
+    margin: 0 auto;
+}
+.pay-installments-bt h2{
+    color: #FFFFFF;
+    text-align: center;
+}
+.pay-installments-bt a{
+    margin: 30px auto 0;
+}
+.check-out-solutions{
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.check-out-solutions-tit{
+    padding: 80px 0 110px;
+}
+.check-out-solutions-tit h2{
+    text-align: center;
+    color: #FFFFFF;
+    max-width: 902px;
+    width: 100%;
+    margin: 0 auto;
+}
+.check-out-solutions-tit .clients-written-photo {
+    max-width: 274px;
+    height: 207px;
+    border-radius: 8px;
+}
+.worrying-your-debts{
+    margin-top: 80px;
+}
+.worrying-your-debts h2{
+    max-width: 864px;
+    width: 100%;
+    margin: 0 auto;
+    text-align: center;
+}
+.worrying-your-debts-flex{
+    margin-top: 60px;
+    display: flex;
+    align-items: flex-start;
+}
+.worrying-your-photo{
+    display: flex;
+    max-width: 445px;
+    width: 100%;
+    height: 668px;
+    border-radius: 8px;
+    position: relative;
+}
+.worrying-your-photo:after{
+    content: "";
+    position: absolute;
+    top: 10px;
+    right: -5px;
+    width: 274px;
+    height: 97%;
+    background: #0396DC;
+    border-radius: 8px;
+}
+.worrying-your-photo img{
+    width: 100%;
+    height: 100%;
+    position: relative;
+    z-index: 7;
+    border-radius: 8px;
+
+}
+.worrying-debts-info{
+    margin-left: 30px;
+}
+.worrying-your-text{
+    margin-top: 30px;
+    padding-left: 70px;
+    position: relative;
+}
+.worrying-your-text:before{
+    content: "";
+    position: absolute;
+    top: -8px;
+    left: 0;
+    width: 50px;
+    height: 50px;
+    background-image: url("../img/Group245.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.worrying-your-text strong{
+    font-weight: bold;
+    font-size: 24px;
+    line-height: 31px;
+    color: #0396DC;
+}
+.worrying-your-text p{
+    font-weight: normal;
+    font-size: 18px;
+    line-height: 23px;
+    color: #000000;
+    margin-top: 10px;
+}
+.get-consultation {
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-top: -156px;
+}
+.get-consultation-tit{
+    display: flex;
+    align-items: center;
+    padding: 194px 0 38px;
+}
+.get-consultation-tit h2{
+    max-width: 308px;
+    width: 100%;
+    color: #FFFFFF;
+}
+.get-consultation .leave-request-form {
+    margin-top: 0;
+    max-width: 572px;
+    width: 100%;
+    margin-left: 99px;
+}
+
+.bankruptcy-procedure{
+    margin: 80px 0 100px;
+    width: 100%;
+}
+.bankruptcy-procedure h2{
+    max-width: 909px;
+    width: 100%;
+    margin: 0 auto;
+    text-align: center;
+}
+.bankruptcy-procedure-flex{
+    display: flex;
+    align-items: flex-end;
+    margin-top: 80px;
+}
+.bankruptcy-procedure-cnt{
+    max-width: 540px;
+    width: 100%;
+    margin-top: 40px;
+}
+.bankruptcy-consequences strong{
+    font-weight: bold;
+    font-size: 24px;
+    line-height: 31px;
+    color: #0396DC;
+}
+.bankruptcy-consequences-info{
+    display: flex;
+    margin-top: 20px;
+}
+.bankruptcy-consequences-icon{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #0396DC;
+    width: 40px;
+    height: 40px;
+    margin-right: 10px;
+}
+.bankruptcy-consequences-info p{
+    font-weight: normal;
+    font-size: 18px;
+    line-height: 23px;
+    color: #262626;
+    max-width: 490px;
+    padding-top: 3px;
+}
+.bankruptcy-procedure-attention{
+    margin-top: 30px;
+    width: 100%;
+    border: 4px solid #0396DC;
+    border-radius: 8px;
+    padding: 21px 20px 30px;
+}
+.bankruptcy-procedure-attention strong{
+    font-weight: bold;
+    font-size: 24px;
+    line-height: 31px;
+    color: #0396DC;
+}
+.bankruptcy-procedure-attention p{
+    margin-top: 10px;
+    font-weight: normal;
+    font-size: 18px;
+    line-height: 23px;
+    color: #262626;
+}
+.bank-positive-sides{
+    max-width: 540px;
+    width: 100%;
+    background: #060D1F;
+    border-radius: 8px 0px 0px 8px;
+    padding: 40px 30px 55px;
+    margin-left: 30px;
+    position: relative;
+}
+.bank-positive-sides:after{
+    content: "";
+    position: absolute;
+    top: 0;
+    right: -173px;
+    max-width: 180px;
+    width: 100%;
+    height: 100%;
+    background: #060D1F;
+
+}
+.bank-positive-sides strong{
+    margin-left: 30px;
+    font-weight: bold;
+    font-size: 24px;
+    line-height: 31px;
+    color: #0396DC;
+}
+.bank-positive-sides ul li{
+    padding-left: 30px;
+    font-weight: normal;
+    font-size: 18px;
+    line-height: 23px;
+    color: #FFFFFF;
+    margin-top: 20px;
+    position: relative;
+}
+.bank-positive-sides ul li:before{
+    content: "";
+    position: absolute;
+    top: 4px;
+    left: 0;
+    width: 20px;
+    height: 15px;
+    background-image: url("../img/ptich.png");
+    background-repeat: no-repeat;
+}
+.write-off-debt{
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+}
+
+.for-map{
+    margin: 40px auto 0;
+    max-width: 1440px;
+    width: 100%;
+    height: 490px;
+    display: flex;
+    justify-content: center;
+}
+
+footer{
+    background: #060D1F;
+}
+.footer-main{
+    max-width: 859px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 47px 0 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.footer-street{
+    display: flex;
+    align-items: center;
+}
+.footer-street-icon, .footer-phone-icon{
+    width: 40px;
+    height: 40px;
+    background: #0396DC;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 20px;
+    border-radius: 50%;
+
+}
+.footer-street p{
+    max-width: 291px;
+    width: 100%;
+    font-weight: normal;
+    font-size: 18px;
+    line-height: 23px;
+    color: #FFFFFF;
+}
+.footer-phone a{
+    display: flex;
+    align-items: center;
+}
+.footer-phone-number strong{
+    font-weight: normal;
+    font-size: 18px;
+    line-height: 23px;
+    color: #FFFFFF;
+}
+.footer-phone-number p{
+    font-weight: normal;
+    font-size: 14px;
+    line-height: 18px;
+    color: rgba(255, 255, 255, 0.5);
+}
+.are-social-networks{
+    display: flex;
+    align-items: center;
+}
+.are-social-networks a{
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 10px;
+    border-radius: 50%;
+}
+.soc-for-wk{
+    background: #0077FF;
+}
+.soc-for-ok{
+    background: #FA880D;
+}
+.are-social-networks p{
+    font-weight: normal;
+    font-size: 18px;
+    line-height: 23px;
+    color: #FFFFFF;
+}
+
+
+@media (max-width: 1438px){
+    .bank-positive-sides:after {
+        right: -100px;
+        max-width: 139px;
+        z-index: -1;
+    }
+    .stages-our-debt-over:before {
+        left: -85px;
+        max-width: 122px;
+    }
+}
+@media (max-width: 1299px){
+    .bank-positive-sides:after {
+        right: -20px;
+        max-width: 38px;
+        z-index: -1;
+    }
+    .clients-written-slider .slick-prev {
+        left: -10px;
+    }
+    .clients-written-slider .slick-next{
+        right: -10px;
+    }
+    .stages-our-debt-over:before {
+        left: -20px;
+        max-width: 49px;
+    }
+}
+@media (max-width: 1169px){
+    .header-title strong {
+        font-size: 22px;
+        line-height: 28px;
+    }
+    .sverdlovsk-region-phone {
+        padding-left: 50px;
+    }
+    h1 {
+        font-weight: bold;
+        font-size: 40px;
+        line-height: 54px;
+        color: #FFFFFF;
+    }
+    h2 {
+        font-size: 32px;
+        line-height: 42px;
+    }
+    h2 span{
+        font-size: 32px;
+        line-height: 42px;
+    }
+
+    .write-bankruptcy-info {
+        max-width: 575px;
+        margin-right: -91px;
+    }
+
+    .write-bankruptcy-flex {
+        padding-top: 60px;
+    }
+    .write-bankruptcy-info ul li {
+        font-size: 22px;
+        line-height: 42px;
+    }
+    .write-bankruptcy-info ul {
+        margin: 30px 0 40px;
+    }
+    .bank-positive-sides:after{
+        display: none;
+    }
+    .stages-our-debt-over:before{
+        display: none;
+    }
+    .block-supervisor {
+        max-width: 440px;
+    }
+    .clients-written {
+        margin: 60px auto 90px;
+    }
+    .stages-our-block {
+        padding: 60px 0 10px;
+    }
+    .stages-our-flex {
+        margin-top: 70px;
+    }
+    .stages-our-debt-over {
+        max-width: 31%;
+        border-radius: 8px;
+    }
+    .hold-meeting-office {
+        max-width: 31.7%;
+        margin-left: 20px;
+        margin-bottom: 70px;
+    }
+    .hold-meeting-office:nth-child(4){
+        margin-left: 0;
+    }
+    .hold-meeting-office:nth-child(6){
+        margin-left: 0;
+    }
+    .stages-our-flex:before{
+        display: none;
+    }
+    .debt-been-canceled {
+        max-width: 624px;
+        margin-left: 20px;
+        margin-right: 0;
+    }
+    .debt-been-canceled:after {
+        right: -26px;
+        width: 50px;
+        height: 50px;
+        background-size: contain;
+    }
+    .result-guaranteed-contract {
+        margin-top: 60px;
+        margin-bottom: -40px;
+    }
+    .result-guaranteed-title p {
+        font-size: 22px;
+        line-height: 29px;
+    }
+    .result-guaranteed-pun {
+        margin: 55px auto 0;
+    }
+    .result-guaranteed-info>p {
+        font-size: 22px;
+        line-height: 29px;
+    }
+    .leave-request-tit {
+        padding: 110px 0 60px;
+        margin: 0 auto;
+    }
+    .leave-request-form {
+        margin-top: 30px;
+    }
+    .leave-request-bg {
+        background-position: center;
+    }
+    .differ-from-other {
+        margin: 60px 0 0;
+    }
+    .differ-our-company {
+        padding: 30px 50px 40px 15px;
+    }
+    .most-competitors {
+        padding: 30px 15px 40px 35px;
+    }
+    .most-competitors-box li:before {
+        left: -24px;
+    }
+    .block-for-test {
+        margin: 60px auto;
+    }
+    .check-out-solutions-tit {
+        padding: 60px 0 90px;
+    }
+    .worrying-your-debts {
+        margin-top: 60px;
+    }
+    .worrying-your-text {
+        margin-top: 25px;
+        padding-left: 60px;
+    }
+    .bankruptcy-procedure {
+        margin: 60px 0 80px;
+    }
+    .bank-positive-sides {
+        padding: 30px 20px 45px;
+        margin-left: 20px;
+    }
+    .bankruptcy-procedure-flex {
+        margin-top: 60px;
+    }
+    .bankruptcy-procedure-cnt {
+        margin-top: 20px;
+    }
+
+    .bankruptcy-consequences-info p {
+        font-size: 17px;
+        max-width: 398px;
+    }
+    .bankruptcy-procedure-attention {
+        margin-top: 20px;
+        padding: 21px 20px 20px;
+    }
+    .write-off-debt {
+        margin-top: 40px;
+    }
+    .bankruptcy-procedure {
+        margin: 60px 0 60px;
+    }
+    .for-map{
+        height: 400px;
+    }
+    .footer-main {
+        padding: 40px 0 40px;
+    }
+}
+@media (max-width: 991px){
+    .sverdlovsk-region ul li {
+        margin-right: 20px;
+    }
+    .header-phone {
+        font-size: 20px;
+        line-height: 26px;
+    }
+    .sverdlovsk-region-phone {
+        padding-left: 12px;
+    }
+    .header-title strong {
+        font-size: 20px;
+        line-height: 26px;
+    }
+    h1 {
+        font-size: 32px;
+        line-height: 42px;
+    }
+    .write-bankruptcy-info {
+        max-width: 365px;
+        margin-right: -80px;
+    }
+    .write-bankruptcy-info ul {
+        margin: 20px 0 30px;
+    }
+    .write-bankruptcy-info ul li {
+        font-size: 20px;
+        line-height: 36px;
+    }
+    .block-supervisor {
+        max-width: 417px;
+    }
+    .debt-been-canceled {
+        max-width: 484px;
+    }
+    .debt-been-canceled p {
+        font-size: 22px;
+        line-height: 28px;
+    }
+    .debt-been-canceled strong {
+        font-weight: bold;
+        font-size: 30px;
+        line-height: 40px;
+        color: #FFFFFF;
+    }
+    .debt-been-canceled .btn {
+        margin: 29px auto -54px;
+    }
+    .debt-been-canceled:after{
+        display: none;
+    }
+    .result-guaranteed-contract {
+        margin-top: 40px;
+    }
+    .leave-request-tit {
+        padding: 90px 0 40px;
+    }
+    .differ-from-other {
+        margin: 40px 0 0;
+    }
+    .differ-other-block {
+        margin: 40px auto 0;
+    }
+    .differ-our-company {
+        display: flex;
+        justify-content: flex-start;
+    }
+    .differ-other-flex {
+        flex-direction: column;
+    }
+    .differ-our-company {
+        padding: 30px 20px 30px 20px;
+        text-align: left;
+        width: 100%;
+    }
+    .differ-our-company-box strong {
+        font-size: 22px;
+        line-height: 28px;
+        text-align: left;
+    }
+    .differ-our-company-box ul li {
+        text-align: left;
+        padding-left: 33px;
+    }
+    .differ-our-company-box ul li:after {
+        left: 0;
+        right: auto;
+    }
+    .differ-our-company-box {
+        max-width: 100%;
+        text-align: left;
+    }
+    .most-competitors-box {
+        max-width: 100%;
+    }
+    .most-competitors {
+        padding: 30px 20px 30px 20px;
+        width: 100%;
+    }
+    .most-competitors-box li {
+        text-align: left;
+        padding-left: 33px;
+    }
+    .most-competitors-box li:before {
+        left: 0;
+    }
+    .differ-our-company-box ul li br{
+        display: none;
+    }
+    .most-competitors-box li br{
+        display: none;
+    }
+    .block-for-test {
+        margin: 40px auto;
+    }
+    h2 {
+        font-size: 24px;
+        line-height: 36px;
+    }
+    h2 span {
+        font-size: 26px;
+        line-height: 36px;
+    }
+    .block-for-test .btn {
+        margin: 25px auto;
+    }
+    .btn {
+        height: 50px;
+    }
+    .pay-installments-title p {
+        font-size: 22px;
+        line-height: 27px;
+    }
+    .pay-installments-icon {
+        width: 85px;
+        height: 85px;
+    }
+    .pay-installments-info p {
+        font-size: 20px;
+        line-height: 27px;
+        margin-top: 10px;
+    }
+    .pay-installments-info strong {
+        font-size: 26px;
+        line-height: 40px;
+    }
+    .pay-installments-info {
+        max-width: 158px;
+        margin: 40px 0 40px;
+    }
+    .pay-installments-info + .pay-installments-info:before {
+        left: -151px;
+        top: 25px;
+        width: 168px;
+        height: 41px;
+        background-size: contain;
+    }
+    .pay-installments-main {
+        padding: 40px 0 40px;
+    }
+    .check-out-solutions-tit .clients-written-photo {
+        max-width: 227px;
+        height: 195px;
+    }
+    .worrying-your-text:before {
+        width: 40px;
+        height: 40px;
+        background-size: contain;
+    }
+    .worrying-your-text {
+        margin-top: 20px;
+        padding-left: 50px;
+    }
+    .worrying-your-text strong {
+        font-size: 20px;
+        line-height: 26px;
+    }
+    .worrying-your-text p {
+        font-size: 16px;
+        line-height: 20px;
+        margin-top: 6px;
+    }
+    .worrying-debts-info {
+        margin-left: 20px;
+    }
+    .worrying-your-photo {
+        max-width: 393px;
+        height: 570px;
+    }
+    .get-consultation {
+        margin-top: -110px;
+    }
+    .get-consultation-tit {
+        padding: 160px 0 30px;
+        flex-direction: column;
+        justify-content: center;
+    }
+    .get-consultation .leave-request-form {
+        margin-top: 30px;
+        margin-left: 0;
+    }
+    .get-consultation-tit h2 {
+        max-width: 508px;
+        text-align: center;
+    }
+    .bank-positive-sides {
+        padding: 25px 15px 30px;
+        margin-left: 20px;
+    }
+    .bankruptcy-procedure-cnt {
+        margin-top: 0;
+    }
+    .bankruptcy-consequences strong {
+        font-size: 20px;
+        line-height: 25px;
+    }
+    .bankruptcy-consequences-info {
+        margin-top: 15px;
+    }
+    .bankruptcy-consequences-icon {
+        width: 35px;
+        height: 35px;
+        margin-right: 5px;
+    }
+    .bankruptcy-consequences-info p {
+        font-size: 16px;
+        max-width: 299px;
+        line-height: 20px;
+    }
+    .bank-positive-sides strong {
+        font-size: 20px;
+        line-height: 25px;
+    }
+    .bank-positive-sides ul li {
+        font-size: 16px;
+        line-height: 22px;
+        margin-top: 18px;
+    }
+    .bankruptcy-procedure-attention {
+        margin-top: 16px;
+        padding: 15px 15px 14px;
+    }
+    .bankruptcy-procedure-attention strong {
+        font-size: 20px;
+        line-height: 26px;
+    }
+    .bankruptcy-procedure-attention p {
+        margin-top: 5px;
+        font-size: 16px;
+        line-height: 20px;
+    }
+    .bankruptcy-procedure-flex {
+        margin-top: 40px;
+    }
+    .footer-street-icon, .footer-phone-icon {
+        width: 35px;
+        height: 35px;
+        margin-right: 15px;
+    }
+    .footer-street p {
+        max-width: 264px;
+        font-size: 16px;
+        line-height: 21px;
+    }
+    .footer-phone-number strong {
+        font-size: 16px;
+        line-height: 20px;
+    }
+    .are-social-networks a {
+        width: 35px;
+        height: 35px;
+        margin-right: 8px;
+    }
+}
+@media (max-width: 766px) {
+    .header-menu{
+        position: relative;
+    }
+    .menu-width {
+        width: 0% !important;
+        -webkit-transition: all 0.5s ease 0s !important;
+        -o-transition: all 0.5s ease 0s !important;
+        transition: all 0.5s ease 0s !important;
+    }
+    .transition-menu {
+        width: 60% !important;
+        -webkit-transition: all 0.5s ease 0s !important;
+        -o-transition: all 0.5s ease 0s !important;
+        transition: all 0.5s ease 0s !important;
+    }
+    .open-menu span{
+        border-radius: 4px;
+    }
+    .open-menu span:nth-child(2), .open-menu span:nth-child(3) {
+        top: 8px;
+    }
+
+    .open-menu span:last-child {
+        top: 16px;
+    }
+    .open-menu {
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        position: absolute;
+        right: 0;
+        z-index: 999;
+        top: 50%;
+        transform: translateY(-50%);
+    }
+
+    .menu-cnt {
+        margin: 0;
+        height: 100%;
+        width: 0;
+        position: fixed;
+        z-index: 99999;
+        top: 0;
+        right: 0;
+        overflow-x: hidden;
+        padding: 50px 0 30px;
+        -webkit-box-orient: vertical;
+        -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+        flex-direction: column;
+        -webkit-box-align: end;
+        -ms-flex-align: end;
+        align-items: flex-end;
+        -webkit-box-pack: start;
+        -ms-flex-pack: start;
+        justify-content: flex-start;
+        background: #060D1F;
+    }
+
+    .menu-cnt ul {
+        -webkit-box-orient: vertical;
+        -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+    }
+
+    .sidenav  ul  li {
+        width: 100%;
+        z-index: 9999;
+        -webkit-transition: 0.2s;
+        -o-transition: 0.2s;
+        transition: 0.2s;
+        margin-right: 0;
+        margin-top: 20px;
+        text-align: right;
+    }
+    .sidenav {
+        flex-direction: column;
+        align-items: flex-end;
+        padding: 0 20px;
+
+    }
+    .sverdlovsk-region-phone {
+        padding-left: 0;
+        margin-top: 10px;
+    }
+    .sidenav ul li a{
+        text-align: right;
+    }
+    .sverdlovsk-region-phone a{
+        width: 100%;
+        margin-top: 10px;
+    }
+    h1 {
+        font-size: 28px;
+        line-height: 36px;
+    }
+    .write-bankruptcy-info ul {
+        margin: 20px 0 20px;
+    }
+    .write-bankruptcy-info ul li {
+        font-size: 18px;
+        line-height: 34px;
+    }
+    .write-bankruptcy-info {
+        max-width: 296px;
+        margin-right: -82px;
+        z-index: 9;
+    }
+    .block-supervisor-info {
+        right: 0;
+        bottom: 101px;
+        max-width: 265px;
+    }
+    .clients-written {
+        margin: 40px auto 80px;
+    }
+    .clients-written-slider {
+        margin-top: 30px;
+    }
+    .clients-written-photo {
+        max-width: 167px;
+        height: 161px;
+    }
+    .clients-written-slider .slick-dots {
+        bottom: -45px;
+    }
+
+    .clients-written-photo {
+        max-width: 167px;
+        height: 161px;
+    }
+    .write-bankruptcy-flex {
+        padding-top: 40px;
+    }
+    .stages-our-block {
+        padding: 40px 0 10px;
+    }
+    .stages-our-debt-over {
+        max-width: 47.5%;
+    }
+    .hold-meeting-office {
+        max-width: 47.8%;
+        margin-bottom: 60px;
+    }
+    .hold-meeting-office:nth-child(3){
+        margin-left: 0;
+    }
+    .stages-our-debt-over strong {
+        font-size: 28px;
+        line-height: 40px;
+    }
+    .stages-our-debt-over p {
+        font-size: 20px;
+        line-height: 26px;
+    }
+    .for-icon-rup:after {
+        background-size: contain;
+        width: 18px;
+        height: 24px;
+    }
+    .hold-meeting-of-text p {
+        font-size: 20px;
+        line-height: 24px;
+    }
+    .hold-meeting-of-text {
+        height: 125px;
+        padding: 35px 10px;
+    }
+    .hold-meeting-office:nth-child(4) {
+        margin-left: 20px;
+    }
+
+    .debt-been-canceled {
+        max-width: 542px;
+        margin-left: 0;
+        margin-bottom: 72px;
+        height: 132px;
+    }
+    .debt-been-canceled strong {
+        font-size: 25px;
+        line-height: 35px;
+    }
+    .debt-been-canceled .btn {
+        margin: 16px auto -10px;
+    }
+    .result-guaranteed-title p {
+        font-size: 20px;
+        line-height: 26px;
+    }
+    .result-guaranteed-info>p {
+        font-size: 18px;
+        line-height: 24px;
+    }
+    .result-guaranteed-info>p strong {
+        font-size: 18px;
+        line-height: 24px;
+    }
+    .leave-request-tit h2 {
+        text-align: center;
+    }
+    .pay-installments-info + .pay-installments-info:before{
+        display: none;
+    }
+    .pay-installments-title p {
+        font-size: 18px;
+        line-height: 22px;
+    }
+    .pay-installments-info p {
+        font-size: 18px;
+        line-height: 24px;
+        margin-top: 10px;
+    }
+    .pay-installments-info strong {
+        font-size: 24px;
+        line-height: 35px;
+    }
+    .pay-installments-info .for-icon-rup:after {
+        width: 15px;
+        height: 18px;
+    }
+    .for-icon-rup {
+        padding-right: 16px;
+    }
+    .check-out-solutions-tit {
+        padding: 40px 0 70px;
+    }
+    .check-out-solutions-tit .clients-written-photo {
+        max-width: 170px;
+        height: 166px;
+    }
+    .worrying-your-debts {
+        margin-top: 40px;
+    }
+    .worrying-your-debts-flex {
+        margin-top: 40px;
+        align-items: center;
+        flex-direction: column;
+    }
+    .worrying-debts-info {
+        margin-left: 0;
+        max-width: 400px;
+        margin-top: 20px;
+    }
+    .get-consultation {
+        margin-top: 40px;
+    }
+    .get-consultation-tit {
+        padding: 40px 0 40px;
+        flex-direction: column;
+        justify-content: center;
+    }
+    .leave-request-inp label input {
+        height: 50px;
+    }
+    .bankruptcy-procedure-flex {
+        margin-top: 40px;
+        flex-direction: column;
+        align-items: center;
+    }
+    .bank-positive-sides {
+        padding: 25px 15px 30px;
+        margin-left: 0;
+        margin-top: 40px;
+        border-radius: 8px;
+    }
+    .bankruptcy-procedure {
+        margin: 40px 0 40px;
+    }
+    .for-map {
+        height: 350px;
+    }
+    .footer-main {
+        padding: 40px 0 40px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .footer-phone{
+        margin-left: 35px;
+    }
+    .are-social-networks {
+        margin-top: 30px;
+    }
+}
+@media (max-width: 574px){
+    .header-title strong {
+        font-size: 16px;
+        line-height: 22px;
+    }
+    .header-title p {
+        font-size: 14px;
+        line-height: 18px;
+    }
+    .block-supervisor{
+        display: none;
+    }
+    h1 {
+        font-size: 28px;
+        line-height: 34px;
+        text-align: center;
+    }
+    .write-bankruptcy-info ul li {
+        font-size: 16px;
+        line-height: 30px;
+    }
+    .write-bankruptcy-info ul li:before {
+        width: 12px;
+        height: 12px;
+    }
+    .write-bankruptcy-info ul {
+        margin: 20px auto 20px;
+        max-width: 249px;
+    }
+    .write-bankruptcy-info a{
+        margin: 0 auto;
+    }
+    h2 span {
+        font-size: 24px;
+        line-height: 30px;
+    }
+    h2 {
+        font-size: 24px;
+        line-height: 30px;
+    }
+    .clients-written-slider .slick-prev {
+        left: 0;
+    }
+    .clients-written-slider .slick-next {
+        right: 0;
+    }
+    .clients-written-photo {
+        max-width: 221px;
+        height: 170px;
+    }
+    .stages-our-flex {
+        margin-top: 40px;
+    }
+    .stages-our-debt-over {
+        max-width: 100%;
+        height: 115px;
+        margin-bottom: 50px;
+    }
+    .stages-our-debt-over strong {
+        font-size: 26px;
+        line-height: 40px;
+    }
+    .hold-meeting-office {
+        max-width: 100%;
+        margin-bottom: 50px;
+        margin-left: 0;
+    }
+    .hold-meeting-of-text {
+        height: 110px;
+        padding: 30px 10px;
+    }
+    .hold-meeting-of-text p {
+        font-size: 18px;
+        line-height: 22px;
+    }
+    .hold-meeting-office:after {
+        max-width: 93%;
+        height: 95px;
+    }
+    .hold-meeting-office:nth-child(4) {
+        margin-left: 0;
+    }
+    .debt-been-canceled strong {
+        font-size: 22px;
+        line-height: 32px;
+    }
+    .result-guaranteed-title p {
+        font-size: 18px;
+        line-height: 22px;
+    }
+    .result-guaranteed-name p {
+        font-size: 15px;
+        line-height: 21px;
+    }
+    .result-guaranteed-info{
+        padding: 10px 15px 20px;
+    }
+    .result-guaranteed-info>p {
+        font-size: 16px;
+        line-height: 22px;
+    }
+    .result-guaranteed-info>p strong {
+        font-size: 16px;
+        line-height: 21px;
+    }
+    .result-guaranteed-pun {
+        margin: 45px auto 0;
+    }
+    .leave-request-fl{
+        flex-direction: column;
+        align-items: center;
+    }
+    .leave-request-inp {
+        margin-right: 0;
+    }
+    .leave-request-fl button{
+        margin-top: 20px;
+    }
+    .pay-installments-flex{
+        flex-direction: column;
+        align-items: center;
+    }
+    .pay-installments-info {
+        max-width: 201px;
+        margin: 30px 0 30px;
+    }
+    .worrying-your-photo {
+        height: 420px;
+    }
+    .worrying-your-text:before {
+        width: 35px;
+        height: 35px;
+        top: 0px;
+    }
+    .worrying-your-text strong {
+        font-size: 18px;
+        line-height: 24px;
+    }
+    .worrying-your-text {
+        margin-top: 20px;
+        padding-left: 43px;
+    }
+    .bankruptcy-consequences-info p {
+        font-size: 16px;
+        max-width: 242px;
+        line-height: 20px;
+    }
+    .bankruptcy-procedure-attention {
+        padding: 15px 10px 15px;
+    }
+    .for-map .leaflet-popup{
+        left: -244px!important;
+    }
+    .footer-phone {
+        margin: 15px 0;
+    }
+    .are-social-networks {
+        margin-top: 15px;
+    }
+    .footer-street p {
+        max-width: 230px;
+        font-size: 14px;
+        line-height: 21px;
+    }
+    .transition-menu {
+        width: 100% !important;
+    }
+    .are-social-networks p {
+        font-size: 16px;
+    }
+}
